@@ -1,0 +1,50 @@
+/* 登录页面样式 */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.login-card .ant-card-head {
+  background-color: #1890ff;
+  color: white;
+  text-align: center;
+  border-bottom: none;
+}
+
+.login-card .ant-card-head-title {
+  color: white;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.login-card .ant-card-body {
+  padding: 30px;
+}
+
+.login-form .ant-form-item {
+  margin-bottom: 24px;
+}
+
+.login-form .ant-input-affix-wrapper {
+  padding: 10px 15px;
+  border-radius: 4px;
+}
+
+.login-form .ant-btn {
+  height: 45px;
+  font-size: 16px;
+  border-radius: 4px;
+  margin-top: 10px;
+}

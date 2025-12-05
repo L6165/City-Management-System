@@ -1,0 +1,114 @@
+/* 布局样式 */
+.layout-sider {
+  position: fixed;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 100;
+}
+
+.layout-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin: 16px;
+  border-radius: 6px;
+}
+
+.layout-logo h2 {
+  color: #fff;
+  margin: 0;
+  font-weight: 600;
+}
+
+.layout-header {
+  padding: 0 24px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+
+.layout-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.layout-header-right {
+  display: flex;
+  align-items: center;
+}
+
+.trigger {
+  font-size: 18px;
+  line-height: 64px;
+  padding: 0 24px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.trigger:hover {
+  color: #1890ff;
+}
+
+.user-info {
+  cursor: pointer;
+  padding: 0 12px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+.user-info:hover {
+  background-color: rgba(0, 0, 0, 0.025);
+}
+
+.layout-content {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  overflow: auto;
+}
+
+/* 响应式布局调整 */
+@media (max-width: 768px) {
+  .layout-content {
+    margin-left: 80px;
+  }
+}
+
+/* 当侧边栏折叠时调整内容区域 */
+.ant-layout-sider-collapsed + .ant-layout .layout-content {
+  margin-left: 80px;
+}
+
+/* 确保内容区域正确显示 */
+.site-layout {
+  margin-left: 200px;
+  transition: margin-left 0.2s;
+}
+
+.ant-layout-sider-collapsed + .site-layout {
+  margin-left: 80px;
+}
+
+/* 菜单样式 */
+.ant-menu-dark {
+  background: #001529;
+}
+
+.ant-menu-dark .ant-menu-item-selected {
+  background-color: #1890ff;
+}
+
+.ant-menu-dark .ant-menu-item:hover {
+  background-color: #1890ff;
+}

@@ -1,0 +1,40 @@
+.profile-container {
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.profile-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.profile-avatar {
+  margin-bottom: 16px;
+  background-color: #1890ff;
+}
+
+.profile-name {
+  margin-bottom: 8px;
+  color: #262626;
+}
+
+.profile-role {
+  color: #8c8c8c;
+}
+
+.profile-form {
+  margin-bottom: 24px;
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
